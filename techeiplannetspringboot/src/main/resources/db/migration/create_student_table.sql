@@ -1,0 +1,10 @@
+CREATE TABLE students (
+id SERIAL PRIMARY KEY,
+name VARCHAR(100) NOT NULL,
+math NUMERIC(5,2) NOT NULL,
+english NUMERIC(5,2) NOT NULL,
+physics NUMERIC(5,2) NOT NULL,
+chemistry NUMERIC(5,2) NOT NULL,
+biology NUMERIC(5,2) NOT NULL,
+created_at TIMESTAMP DEFAULT now()
+);
